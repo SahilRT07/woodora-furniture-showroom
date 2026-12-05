@@ -1,12 +1,12 @@
 # ✦ WOODORA — Premium Furniture Showroom
 
-\<h3 align="center">Modern Furniture. Timeless Comfort.\</h3>
+<h3 align="center">Modern Furniture. Timeless Comfort.</h3>
 
-\<p align="center">   A premium digital showroom experience for modern furniture brands, combining elegant interiors, curated collections, and refined craftsmanship. \</p>
+<p align="center">   A premium digital showroom experience for modern furniture brands, combining elegant interiors, curated collections, and refined craftsmanship. </p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React 19"/>   \<img src="[https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite 6"/>   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/Responsive-Design-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Responsive-Design-2E8B57?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Responsive Design"/> \</p>
+<p align="center">   <img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React 19"/>   <img src="[https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite 6"/>   <img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   <img src="[https://img.shields.io/badge/Responsive-Design-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Responsive-Design-2E8B57?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Responsive Design"/> </p>
 
-\<p align="center">   \<a href="YOUR_LIVE_DEMO_URL">🌐 Live Demo\</a> \&nbsp; • \&nbsp;   \<a href="YOUR_GITHUB_REPOSITORY_URL">📂 Source Code\</a> \</p>
+<p align="center">   <a href="YOUR_LIVE_DEMO_URL">🌐 Live Demo\</a> \&nbsp; • \&nbsp;   <a href="YOUR_GITHUB_REPOSITORY_URL">📂 Source Code</a> </p>
 
 ---
 
@@ -18,7 +18,7 @@ WOODORA is a modern furniture showroom website built to showcase premium furnitu
 
 Designed for furniture retailers, manufacturers, and interior design studios, the project brings together editorial-inspired layouts, interactive product discovery, and bespoke furniture storytelling.
 
-\<p align="center">   \<img src="YOUR_HOMEPAGE_SCREENSHOT_URL" alt="WOODORA Homepage Preview" width="100%"/> \</p>
+<p align="center">   <img src="YOUR_HOMEPAGE_SCREENSHOT_URL" alt="WOODORA Homepage Preview" width="100%"/> </p>
 
 ---
 
