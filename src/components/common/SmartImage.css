@@ -1,0 +1,74 @@
+.smart-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--color-beige-light);
+}
+
+.smart-image::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    var(--color-beige-light) 0%,
+    var(--color-beige) 50%,
+    var(--color-beige-light) 100%
+  );
+  background-size: 200% 100%;
+  animation: smart-image-shimmer 1.4s ease-in-out infinite;
+  opacity: 1;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.smart-image.is-loaded::before {
+  opacity: 0;
+  animation: none;
+}
+
+.smart-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition:
+    opacity 0.45s ease,
+    transform 0.7s var(--ease-editorial);
+}
+
+.smart-image.is-loaded img {
+  opacity: 1;
+}
+
+.smart-image__fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--color-muted-text);
+  background-color: var(--color-beige);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 1rem;
+  text-align: center;
+}
+
+@keyframes smart-image-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .smart-image::before {
+    animation: none;
+  }
+}

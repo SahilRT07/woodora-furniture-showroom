@@ -1,0 +1,98 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: var(--radius-none);
+  border: 1px solid transparent;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--sm {
+  padding: 0.65rem 1.2rem;
+  font-size: 0.72rem;
+}
+
+.btn--md {
+  padding: 0.9rem 1.75rem;
+  font-size: 0.78rem;
+}
+
+.btn--lg {
+  padding: 1.05rem 2.2rem;
+  font-size: 0.82rem;
+}
+
+.btn--full {
+  width: 100%;
+}
+
+.btn--primary {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  border-color: var(--color-charcoal);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-walnut);
+  border-color: var(--color-walnut);
+}
+
+.btn--secondary {
+  background-color: var(--color-walnut);
+  color: var(--color-ivory);
+  border-color: var(--color-walnut);
+}
+
+.btn--secondary:hover {
+  background-color: var(--color-walnut-dark);
+  border-color: var(--color-walnut-dark);
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+}
+
+.btn--outline-light {
+  background-color: transparent;
+  color: var(--color-ivory);
+  border-color: rgba(248, 246, 241, 0.65);
+}
+
+.btn--outline-light:hover {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  border-color: var(--color-ivory);
+}
+
+.btn--light {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  border-color: var(--color-ivory);
+}
+
+.btn--light:hover {
+  background-color: var(--color-beige);
+  border-color: var(--color-beige);
+}

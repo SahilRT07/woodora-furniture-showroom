@@ -1,0 +1,32 @@
+.product-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.product-gallery__main {
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+}
+
+.product-gallery__thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.product-gallery__thumb {
+  border: 1.5px solid var(--color-border);
+  padding: 2px;
+  background-color: var(--color-white);
+  opacity: 0.72;
+  transition:
+    opacity var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.product-gallery__thumb:hover,
+.product-gallery__thumb.is-active {
+  opacity: 1;
+  border-color: var(--color-walnut);
+}
